@@ -3,14 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-orange)](./LICENSE)
 [![Made with Flutter](https://img.shields.io/badge/made%20with-Flutter-blue)](https://flutter.dev/)
 
-> 🚀 This project is the base model of [Zirel POS](https://zirelpos.com/). If you want a ready-to-use, feature-complete POS app, you might want to check it out, it's free, no card required.
+> 🚀 This project is the base of [Zirel POS](https://zirelpos.com/?utm_source=github.com&utm_medium=readme&utm_campaign=flutter-pos&utm_content=readme-note), a complete, ready-to-use POS app for retail, food and drink, beauty, and service businesses. It brings sales, orders, stock, customers, staff, and reports together in one app. Available on Android, with iOS and Windows coming soon. Start on the Free plan, with no time limit and no card required.
 
 <p>
-  <a href="https://zirelpos.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/zirel_pos_banner_dark.webp">
-      <img src="docs/zirel_pos_banner_light.webp" alt="Try Zirel POS Free. The Free plan has no time limit. Upgrade in the app when you need more.">
-    </picture>
+  <a href="https://zirelpos.com/?utm_source=github.com&amp;utm_medium=readme&amp;utm_campaign=flutter-pos&amp;utm_content=readme-banner">
+    <img src="docs/zirel_pos_banner_light.webp" alt="Zirel POS: Run Your Whole Business with One POS App, for retail, food and drink, beauty and services. Try Zirel POS Free.">
   </a>
 </p>
 
